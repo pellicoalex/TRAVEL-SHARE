@@ -1,0 +1,59 @@
+# ------------------------------
+# Laravel Core
+# ------------------------------
+/vendor
+/node_modules
+
+# ------------------------------
+# Environment
+# ------------------------------
+.env
+.env.*
+!.env.example
+
+# ------------------------------
+# Application
+# ------------------------------
+/public/storage
+/public/build
+/public/hot
+
+# ------------------------------
+# Storage
+# ------------------------------
+/storage/*.key
+/storage/debugbar
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+
+!/storage/framework/cache/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/testing/.gitignore
+!/storage/framework/views/.gitignore
+
+# ------------------------------
+# Cache
+# ------------------------------
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
+
+# ------------------------------
+# Testing
+# ------------------------------
+.phpunit.result.cache
+
+# ------------------------------
+# Editor / OS
+# ------------------------------
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+
+# ------------------------------
+# Logs
+# ------------------------------
+*.log
